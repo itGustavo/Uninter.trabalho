@@ -1,0 +1,61 @@
+/* =============================
+   CSS3 – Estilos do Portfólio Acadêmico
+   ============================= */
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color:#f4f6f8;
+  color:#333;
+  line-height:1.6;
+}
+
+header{
+  background-color:#1e293b;
+  color:#ffffff;
+}
+
+.container{
+  max-width:1000px;
+  margin:0 auto;
+  padding:1rem;
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:1rem;
+  margin:0;
+  padding:0;
+}
+
+nav a{
+  text-decoration:none;
+  color:#cbd5f5;
+}
+
+nav a:hover,
+nav a.active{
+  color:#ffffff;
+  text-decoration:underline;
+}
+
+main section{
+  background-color:#ffffff;
+  margin:1.5rem 0;
+  padding:1.5rem;
+  border-radius:6px;
+}
+
+footer{
+  text-align:center;
+  font-size:0.9rem;
+  color:#555;
+  padding:1rem;
+}
